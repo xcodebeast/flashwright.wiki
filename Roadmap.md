@@ -11,6 +11,6 @@
 11. Support touch gestures
 12. Support zoom
 13. Clipboard helpers
-14. Option to share app asset cache instead of clearing HTTP cache between tests forcing each test to download the whole
+14. Option to share app asset cache instead of clearing HTTP cache between tests forcing each test to download the whole app
 
 Note: We might not be able to implement all these things since many of them are just untested ideas.
