@@ -13,6 +13,6 @@
 13. Clipboard helpers
 14. Option to share app asset cache instead of clearing HTTP cache between tests forcing each test to download the whole app
 15. Group failures by cause. When 40 tests fail because login is down, agent mode prints all 40. Print the cause once, with the list of affected tests.
-16. Near-miss warnings. Flag tests that passed but almost didn't: an assertion that needed 4.8 of its 5 seconds, a call without await, or a click before the page was ready.
+16. Near-miss warnings. Flag tests that passed but almost didn't: an assertion that needed 4.8 of its 5 seconds or a click before the page was ready.
 
 Note: We might not be able to implement all these things since many of them are just untested ideas.
