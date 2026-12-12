@@ -1,6 +1,4 @@
 - Support warm sessions in Windows.
-- Run only affected tests with `--only-changed`.
-- Option to keep dev servers running between runs.
 - Option to skip timer waits. Fast-forward debounces, polling and retries while a test only waits.
 - Tools to help users identify flaky tests.
 - Network throttling
